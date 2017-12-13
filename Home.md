@@ -1,4 +1,4 @@
-Welcome to the WeatherStation01 wiki!
+Welcome to the WeatherStation02 wiki!
 
 This is a very simple weather station.
 
