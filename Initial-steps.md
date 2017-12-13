@@ -1,4 +1,4 @@
-### Comnponents
+### Components
 
 As it turned out, I already had a D1 Mini NodeMCU ESP8266 module in hand, along with a no-name generic DHT shield for it. These were ordered from AliExpress sometime in the past year or so.
 
@@ -8,7 +8,7 @@ The only assembly work required was soldering suitable headers in place. I used 
 I signed up for an account on Weather Underground. I encountered a glitch while trying to register a personal weather station on the site...it seems to not work correctly with Chrome. Switching to Firefox enabled me to successfully register a PWS but I had to make guesses about the exact altitude and height. We're very near the top of a hill which the geo data says is 511 ft elevation.
 
 ### Inspirations
-For software, I was expecting to start with the code used at this Hackster.io project:
+In general, I was expecting to start with the code used at this Hackster.io project:
 
 https://www.hackster.io/13699/autonomous-weather-station-with-esp8266-90f8b3
 
@@ -66,3 +66,5 @@ I've had the DHT_DEBUG set for a while but never see anything from that library.
 OK, on the D1 Mini, the pin labeled D4 corresponds with GPIO2. Changing the value of DHTPIN back to 2 gave me sensible temperature and humidity values. I changed the sleep interval to 900 seconds (15 minutes) and plugged the device in on the outlet on the screened porch. It apparently takes a while for wunderground.com to start showing reports for you, so I probably can't expect to see anything there until tomorrow. Will have to capture an report the status of the GET transaction if no results show up.
 
 **DHT Works**. **WiFi Works.** Reporting to Weather Underground **status UNKNOWN**
+
+Uploaded code to GitHub, now using WeatherStation02 as project name; forked from wero1414 and renamed but I had already created WeatherStation01 with a different license.
