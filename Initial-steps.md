@@ -7,6 +7,9 @@ The only assembly work required was soldering suitable headers in place. I used 
 ### Weather Underground
 I signed up for an account on Weather Underground. I encountered a glitch while trying to register a personal weather station on the site...it seems to not work correctly with Chrome. Switching to Firefox enabled me to successfully register a PWS but I had to make guesses about the exact altitude and height. We're very near the top of a hill which the geo data says is 511 ft elevation.
 
+A description of the upload protocol for wunderground.com can be found at:   
+http://wiki.wunderground.com/index.php/PWS_-_Upload_Protocol
+
 ### Inspirations
 In general, I was expecting to start with the code used at this Hackster.io project:
 
