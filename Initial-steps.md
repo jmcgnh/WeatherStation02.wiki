@@ -15,7 +15,7 @@ In general, I was expecting to start with the code used at this Hackster.io proj
 
 https://www.hackster.io/13699/autonomous-weather-station-with-esp8266-90f8b3
 
-which is a more ambitious project than I'm starting with, but has the right sort of aspirational goals: solar powered, batter backup, etc.
+which is a more ambitious project than I'm starting with, but has the right sort of aspirational goals: solar powered, battery backup, etc.
 
 There's a repository associated with above project at: wero1414/ESPWeatherStation
 
@@ -25,7 +25,7 @@ So I added, in preferences, the additional board manager:
     http://arduino.esp8266.com/stable/package_esp8266com_index.json
 and went through the steps to install this as an available board manager.
 
-I then downloaded the wero1414 repo mentioned above and started wacking away at the code to customize it for my location and reduced functionality. I placed the IDs and PASSWDs in a separate my.secret file that won't upload to GitHub because of an entry in .gitignore. I'll add a my.secret.example file to show what mine looks like, but without giving away any secrets.
+I then downloaded the wero1414 repo mentioned above and started whacking away at the code to customize it for my location and reduced functionality. I placed the IDs and PASSWDs in a separate my.secret file that won't upload to GitHub because of an entry in .gitignore. I'll add a my.secret.example file to show what mine looks like, but without giving away any secrets.
 
 ### Customization, development and debugging (lots of debugging)
 Looking at the back of my DHT shield, I can see that the data connection is wired to pin D4.
