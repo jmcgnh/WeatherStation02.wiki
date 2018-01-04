@@ -7,8 +7,8 @@ This is a very simple weather station.
 
 Connecting to Weather Underground (wunderground.com) over WiFi. May also record data to another IOT database, undetermined at this point, but most likely either Phant (I know, Sparkfun has discontinued Phant, but my local server can run the Phant code as long as I need it to) or ThingSpeak.
 
-![weather station 02](https://i.imgur.com/ddgHNPa.jpg)
+![weather station 02](https://i.imgur.com/n4T9upl.jpg)
 
 ## 2017-12-31
 
-Added barometric pressure sensor. Need an updated photo!
+Added barometric pressure sensor.
