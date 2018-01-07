@@ -6,4 +6,8 @@ The other thing I started looking into was the support for https transactions fo
 
 Added the BMP180 barometric pressure sensor, which also reports temperature.
 
-Close to trying https and POST support, but not quite there yet.
+## 2018-01-04
+
+POST requests receive no response from wunderground.com, so that seems to be a dead end.
+
+Switched to using HTTPS for requests, using the signature method of verification mentioned above.
