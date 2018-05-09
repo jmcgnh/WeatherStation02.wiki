@@ -25,3 +25,9 @@ This fragility problem leaves a dilemma. One solution would be to simply relay t
 ###### Missing temp readings
 
 In viewing the history on wunderground.com, I see that the pressure readings are consistently there, every 10 minutes, but the temperature and humidity (dew point) measurements have holes. It looks like I'll need to implement some local monitoring to figure out why the DHT sensor is not reporting. I don't think it was an environmental problem, but having the sensors covered with snow does not seem like a good thing; I've put them in a plastic box into which I've slotted some breathing holes (I'm rather far from a precision Dremel tool operator). It's too early to tell if this box is going to collect condensation, or otherwise distort the readings.
+
+###### 2018-05-08
+
+Noticed that station had stopped reporting on 6 May. I thought perhaps the cert for wunderground.com had changed, so the signature might need to be updated. I should have just tried hitting the reset button.
+
+When I brought the device inside and hooked it up to the Arduino IDE, I could not initially get it to accept downloaded code or display output on the serial monitor. Unplugging and plugging in again, hitting reset button, etc. After a few tries, and I can't be certain which things actually fixed the problem--but with no new code loaded--the serial monitor showed normal operation, no changed signature needed. So I'll put it back in place as-is (with the D0->reset jumper restored). It has made a few reports on schedule since I put it back on duty, so we'll just watch it from here.
