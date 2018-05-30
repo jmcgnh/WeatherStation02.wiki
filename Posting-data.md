@@ -35,3 +35,7 @@ When I brought the device inside and hooked it up to the Arduino IDE, I could no
 ###### 2018-05-29
 
 After much struggle with other options, I settled on a very modest upgrade from my former Phant database. Instead of modified Phant codeto get https service, I now run completely stock Phant code behind HAProxy. This is all running on a VM built from the Turnkey Linux node.js appliance. HAProxy provides some glue that allows my Electric-Imp-based garage door monitor to continue to report as it always has (the switch of hosts was transparent to it) and translates https requests from both internal and external connections into local http requests on port 8080 to get to Phant.
+
+###### 2018-05-30
+
+Oh, yes, the current code for posting to Phant uses POST method. Waiting to see how long the battery lasts, among other things. So far, it's still going strong.
