@@ -19,3 +19,5 @@ Time for some updates. This project had been running for years, but quit working
 
 Note that it is still set up to report to my local Phant server and to WeatherUnderground. I haven't changed out the sensors, though I do have some BME280 modules available.
 
+Oh, I should probably mention somewhere that I went from using the Arduino IDE to PlatformIO under VS Code.
+
