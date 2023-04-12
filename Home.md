@@ -12,3 +12,10 @@ Connecting to Weather Underground (wunderground.com) over WiFi. May also record 
 ## 2017-12-31
 
 Added barometric pressure sensor.
+
+## 2023-04-12
+
+Time for some updates. This project had been running for years, but quit working when the thumbprint for the destination server changed.
+
+Note that it is still set up to report to my local Phant server and to WeatherUnderground. I haven't changed out the sensors, though I do have some BME280 modules available.
+
