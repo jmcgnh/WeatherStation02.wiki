@@ -21,3 +21,6 @@ Note that it is still set up to report to my local Phant server and to WeatherUn
 
 Oh, I should probably mention somewhere that I went from using the Arduino IDE to PlatformIO under VS Code.
 
+## 2024-04-16
+
+Finally circling back to look at this project again. I expect to add syslog and repair the WeatherUnderground parts, meanwhile refactoring into a more modular form. It's an aspiration, but no promises on the time to completion.
